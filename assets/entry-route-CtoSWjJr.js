@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{m as t,s as n,t as r}from"./router-DnIczi3C.js";var i,a,o,s,c,l,u;function d(){return(d=e((()=>{n(),i=`/demo`,a=`/wishlist`,o=`/pricing`,s=`/privacy`,c=`/terms`,l=`/refunds`,u=`/register`,[...r,...t],i.slice(1)})))()}export{s as a,d as c,o as i,u as n,l as o,i as r,c as s,a as t};

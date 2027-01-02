@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{W as t,yt as n}from"./client-BMbv_IkY.js";async function r(e,t,r){let i=e.target;t?.(i.value.replace(/[^0-9.]/g,``)),await n();let a=r();i.value=a==null?``:String(a)}function i(){return(i=e((()=>{t()})))()}export{r as n,i as t};

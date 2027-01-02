@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t;function n(){return(n=e((()=>{t=Object.freeze({phase:`opening`,ready:!1,updating:!1,platformsTotal:0,platformsDone:0,platformsServed:0,editionsTotal:0,editionsDone:0,currentPlatformId:null,failedPlatformIds:[],error:null,platforms:[],version:0,checkedAt:null})})))()}export{n,t};

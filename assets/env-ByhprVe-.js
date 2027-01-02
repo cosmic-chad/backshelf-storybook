@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t,n,r,i;function a(){return(a=e((()=>{t=`/backshelf-storybook/images`,n=`/backshelf-storybook/images/video-posters`,r=`production`,i=`cosmicthread-20`})))()}export{a,n as i,t as n,r,i as t};

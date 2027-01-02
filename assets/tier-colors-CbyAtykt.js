@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";var t;function n(){return(n=e((()=>{t={tier1Cents:1500,tier2Cents:4e3,tier3Cents:7e3}})))()}export{n,t};

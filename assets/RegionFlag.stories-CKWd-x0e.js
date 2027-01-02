@@ -1,0 +1,15 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{Jt as t,L as n,Mt as r,Ot as i,Yt as a,_t as o,at as s,kt as c,nn as l,rt as u,s as d,t as f}from"./client-BMbv_IkY.js";import{i as p,r as m}from"./regions-_8HQqomW.js";import{Q as h,it as g}from"./iframe-CMZkaV_Q.js";import{i as _,n as v,r as y,t as b}from"./create-runtime-stories-Bij41CKu.js";import{n as x,t as S}from"./RegionFlag-NxZYd22s.js";function C(e,s){a(s,!1),d();var f=O(),p=c(f);T(p,{name:`All regions`,template:e=>{var t=E();n(t,5,()=>m,e=>e,(e,t)=>{S(e,{get region(){return o(t)}})}),l(t),u(e,t)},$$slots:{template:!0},parameters:{docs:{description:{story:`All ten in the Library filter's order, to compare them side by side.
+US reads "North America", because the region is the continent. Asia has no
+flag and shows its code, and worldwide shows a globe.`}},__svelteCsf:{rawCode:`<div style="display: flex; gap: var(--space-sm); align-items: center;">
+  {#each REGION_SORT_ORDER as region (region)}
+    <RegionFlag {region} />
+  {/each}
+</div>`}}});var h=r(p,2);T(h,{name:`With the code beside it`,template:e=>{var t=D(),n=i(t);S(n,{region:`US`,code:!0});var a=r(n,2);S(a,{region:`JP`,code:!0});var o=r(a,2);S(o,{region:`EU`,code:!0});var s=r(o,2);S(s,{region:`WW`,code:!0});var c=r(s,2);S(c,{region:`AS`,code:!0}),l(t),u(e,t)},$$slots:{template:!0},parameters:{docs:{description:{story:`The look: the flag in its hairline, the code beside it.`}},__svelteCsf:{rawCode:`<div style="display: flex; gap: var(--space-md); align-items: center;">
+  <RegionFlag region="US" code />
+  <RegionFlag region="JP" code />
+  <RegionFlag region="EU" code />
+  <RegionFlag region="WW" code />
+  <RegionFlag region="AS" code />
+</div>`}}}),u(e,f),t()}var w,T,E,D,O,k,A,j,M;function N(){return(N=e((()=>{g(),h(),_(),x(),p(),f(),v(),w={title:`Primitives/RegionFlag`,component:S,tags:[`autodocs`],parameters:{docs:{description:{component:`An edition's region as a flag, 16 by 12 inside a hairline. Eight regions show the country's own flag, worldwide shows a globe, and Asia, which has no flag, shows its code. The Library card footer and the game detail pane draw it.
+
+It names the region on hover and to a screen reader, since a flag alone says nothing to either. code puts the region code beside the flag. It is off by default. decorative hides the mark from a screen reader when the caller already names the region in text, as a checkbox row does.`}}},argTypes:{region:{control:`select`,options:m}},args:{region:`US`}},{Story:T}=y(w),E=s(`<div style="display: flex; gap: var(--space-sm); align-items: center;"></div>`),D=s(`<div style="display: flex; gap: var(--space-md); align-items: center;"><!> <!> <!> <!> <!></div>`),O=s(`<!> <!>`,1),C.__docgen={data:[],name:`RegionFlag.stories.svelte`},k=b(C,w),A=[`AllRegions`,`WithTheCodeBesideIt`],j={...k.AllRegions,tags:[`svelte-csf-v5`]},M={...k.WithTheCodeBesideIt,tags:[`svelte-csf-v5`]}})))()}N();export{j as AllRegions,M as WithTheCodeBesideIt,A as __namedExportsOrder,w as default};

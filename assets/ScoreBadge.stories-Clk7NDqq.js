@@ -1,0 +1,15 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{Jt as t,Mt as n,Ot as r,Yt as i,at as a,kt as o,nn as s,rt as c,s as l,t as u}from"./client-BMbv_IkY.js";import{Q as d,it as f}from"./iframe-CMZkaV_Q.js";import{i as p,n as m,r as h,t as g}from"./create-runtime-stories-Bij41CKu.js";import{n as _,t as v}from"./ScoreBadge-DO3DrSdZ.js";function y(e,a){i(a,!1),l();var u=C(),d=o(u);x(d,{name:`Top of the scale`,args:{score:95},parameters:{__svelteCsf:{rawCode:`<ScoreBadge {...args} />`}}});var f=n(d,2);x(f,{name:`Side by side`,template:e=>{var t=S(),i=r(t);v(i,{score:95,kind:`critic`});var a=n(i,2);v(a,{score:88,kind:`critic`});var o=n(a,2);v(o,{score:80,kind:`critic`});var l=n(o,2);v(l,{score:72,kind:`critic`});var u=n(l,2);v(u,{score:45,kind:`critic`});var d=n(u,2);v(d,{score:9.3,kind:`user`});var f=n(d,2);v(f,{score:8.8,kind:`user`});var p=n(f,2);v(p,{score:null,kind:`critic`});var m=n(p,2);v(m,{score:0,kind:`user`}),s(t),c(e,t)},$$slots:{template:!0},parameters:{docs:{description:{story:`Every tier of the scale, the user scale beside the critic one, and the
+dash for no score. A catalog user score of 0 means nobody rated it, so it
+shows the same dash.`}},__svelteCsf:{rawCode:`<div style="display: flex; gap: 8px;">
+  <ScoreBadge score={95} kind="critic" />
+  <ScoreBadge score={88} kind="critic" />
+  <ScoreBadge score={80} kind="critic" />
+  <ScoreBadge score={72} kind="critic" />
+  <ScoreBadge score={45} kind="critic" />
+  <ScoreBadge score={9.3} kind="user" />
+  <ScoreBadge score={8.8} kind="user" />
+  <ScoreBadge score={null} kind="critic" />
+  <ScoreBadge score={0} kind="user" />
+</div>`}}}),c(e,u),t()}var b,x,S,C,w,T,E,D;function O(){return(O=e((()=>{f(),d(),p(),_(),u(),m(),b={title:`Primitives/ScoreBadge`,component:v,tags:[`autodocs`],parameters:{docs:{description:{component:`A critic or user score as a flat 20px pill. Every score is tinted on the five verdict tiers of helpers.js's scoreClass: over 93 takes tier 1, 85 and up tier 2, 78 and up tier 3, 70 and up tier 4, and under 70 tier 5 (the same fractions of 10 for a user score). On the light theme a score is ink on its pastel fill. A critic score is out of 100 and a user score is out of 10. The tooltip names which score it is. The card pills, the game detail pane and the Wishlist table draw it.
+
+A catalog user score of 0 means nobody rated the game, so it reads as no score. The caller passes isCustom to show a custom entry's own typed 0.`}}},argTypes:{score:{control:`number`},kind:{control:`inline-radio`,options:[`critic`,`user`]},isCustom:{control:`boolean`}},args:{score:88,kind:`critic`,isCustom:!1}},{Story:x}=h(b),S=a(`<div style="display: flex; gap: 8px;"><!> <!> <!> <!> <!> <!> <!> <!> <!></div>`),C=a(`<!> <!>`,1),y.__docgen={data:[],name:`ScoreBadge.stories.svelte`},w=g(y,b),T=[`TopOfTheScale`,`SideBySide`],E={...w.TopOfTheScale,tags:[`svelte-csf-v5`]},D={...w.SideBySide,tags:[`svelte-csf-v5`]}})))()}O();export{D as SideBySide,E as TopOfTheScale,T as __namedExportsOrder,b as default};

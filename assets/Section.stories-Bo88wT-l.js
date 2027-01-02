@@ -1,0 +1,17 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{Ct as t,E as n,J as r,Jt as i,Mt as a,Ot as o,Yt as s,an as c,at as l,i as u,kt as d,lt as f,nn as p,o as m,rt as h,s as g,t as _,tn as v}from"./client-BMbv_IkY.js";import{Q as y,it as b}from"./iframe-CMZkaV_Q.js";import{i as x,n as S,r as C,t as w}from"./create-runtime-stories-Bij41CKu.js";import{n as T,t as E}from"./SectionLabel-CbDwUX_z.js";function D(e,i){let a=u(i,`class`,3,``);var s=O(),l=o(s);r(l,()=>i.children??c),p(s),t(()=>n(s,1,`section ${a()??``}`,`svelte-7a8mnf`)),h(e,s)}var O;function k(){return(k=e((()=>{b(),_(),O=l(`<div><!></div>`),D.__docgen={data:[{name:`class`,visibility:`public`,keywords:[],kind:`let`,type:{kind:`type`,type:`string`,text:`string`},static:!1,readonly:!1},{name:`children`,visibility:`public`,keywords:[{name:`required`,description:``}],kind:`let`,type:{kind:`type`,type:`any`,text:`any`},static:!1,readonly:!1}],name:`Section.svelte`}})))()}function A(e,t){s(t,!1),g();var n=R(),r=d(n);M(r,{name:`Without a label`,template:(e,t=c)=>{var n=P();D(o(n),m(t,{children:(e,t)=>{var n=N();h(e,n)},$$slots:{default:!0}})),p(n),h(e,n)},$$slots:{template:!0},parameters:{__svelteCsf:{rawCode:`<div style="width: 360px;">
+  <Section {...args}>
+    <p style="margin: 0;">Tidewater Run is on your Wishlist under March.</p>
+  </Section>
+</div>`}}});var l=a(r,2);M(l,{name:`Stacked`,template:(e,t=c)=>{var n=L(),r=o(n);D(r,m(t,{children:(e,t)=>{var n=F(),r=d(n);E(r,{children:(e,t)=>{v();var n=f(`Release`);h(e,n)},$$slots:{default:!0}}),v(2),h(e,n)},$$slots:{default:!0}})),D(a(r,2),m(t,{children:(e,t)=>{var n=I(),r=d(n);E(r,{children:(e,t)=>{v();var n=f(`Notes`);h(e,n)},$$slots:{default:!0}}),v(2),h(e,n)},$$slots:{default:!0}})),p(n),h(e,n)},$$slots:{template:!0},parameters:{docs:{description:{story:`Two in a row, which is how the detail pane stacks them: each divider
+separates one block from the next.`}},__svelteCsf:{rawCode:`<div style="width: 360px; display: flex; flex-direction: column; gap: var(--space-md-lg);">
+  <Section {...args}>
+    <SectionLabel>Release</SectionLabel>
+    <p style="margin: 0;">7 June 2022</p>
+  </Section>
+  <Section {...args}>
+    <SectionLabel>Notes</SectionLabel>
+    <p style="margin: 0;">Wait for a sale on the physical copy.</p>
+  </Section>
+</div>`}}}),h(e,n),i()}var j,M,N,P,F,I,L,R,z,B,V,H;function U(){return(U=e((()=>{b(),y(),x(),k(),T(),_(),S(),j={title:`Primitives/Section`,component:D,tags:[`autodocs`],parameters:{docs:{description:{component:`A bordered content block with a top divider, the recurring shell for grouped fields and facts. The legal pages draw it. It usually opens with a SectionLabel, and sometimes holds only content.
+
+The caller passes extra classes through class. The caller's own style block must target them with :global(...), because they land on a child component's markup.`}}},argTypes:{class:{control:`text`}}},{Story:M}=C(j),N=l(`<p style="margin: 0;">Tidewater Run is on your Wishlist under March.</p>`),P=l(`<div style="width: 360px;"><!></div>`),F=l(`<!> <p style="margin: 0;">7 June 2022</p>`,1),I=l(`<!> <p style="margin: 0;">Wait for a sale on the physical copy.</p>`,1),L=l(`<div style="width: 360px; display: flex; flex-direction: column; gap: var(--space-md-lg);"><!> <!></div>`),R=l(`<!> <!>`,1),A.__docgen={data:[],name:`Section.stories.svelte`},z=w(A,j),B=[`WithoutALabel`,`Stacked`],V={...z.WithoutALabel,tags:[`svelte-csf-v5`]},H={...z.Stacked,tags:[`svelte-csf-v5`]}})))()}U();export{H as Stacked,V as WithoutALabel,B as __namedExportsOrder,j as default};

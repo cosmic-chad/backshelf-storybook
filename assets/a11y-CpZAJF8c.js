@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";function t(e,t,n=`2026-11-04`){return{a11y:{config:{rules:[{id:e,enabled:!1}]},accepted:{rule:e,why:t,reviewed:n}}}}function n(){return(n=e((()=>{})))()}export{n,t};

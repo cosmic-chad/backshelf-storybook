@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DCVmFlr0.js","./rolldown-runtime-sJBDdmOt.js","./dist-B42ExG-6.js"])))=>i.map(i=>d[i]);
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./preload-helper-2GovK0wV.js";import{i as r,r as i}from"./dist-B42ExG-6.js";var a;function o(){return(o=e((()=>{i(),t(),a=r(`Browser`,{web:()=>n(()=>import(`./web-DCVmFlr0.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1,2]),import.meta.url)})})))()}o();export{a as Browser};
